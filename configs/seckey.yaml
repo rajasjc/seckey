@@ -1,0 +1,31 @@
+# seckey.yaml — Secret & Key Lifecycle Automation Platform
+# All values here are overridden by CLI flags and environment variables (SECKEY_*)
+
+provider: local          # local | aws | azure | hashicorp | fortanix | thales
+provider_config: ""      # region / vault URL / endpoint
+
+audit_log: audit.jsonl   # append-only JSONL audit log
+output: table            # table | json
+
+notify: stdout           # stdout | slack | teams | siem
+webhook: ""              # Slack / Teams / SIEM webhook URL
+
+# Provider-specific (overridden by --provider-config flag)
+aws:
+  region: ap-southeast-1
+
+azure:
+  vault_url: https://mykeyvault.vault.azure.net
+
+hashicorp:
+  address: https://vault.internal:8200
+  token: ""              # set via VAULT_TOKEN env var
+
+fortanix:
+  endpoint: https://dsm.fortanix.com
+  api_key: ""
+
+thales:
+  endpoint: https://ciphertrust.internal
+  username: ""
+  password: ""

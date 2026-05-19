@@ -1,0 +1,1 @@
+{"timestamp":"2026-05-19T13:24:05.2468513Z","event_type":"ONBOARD","asset_id":"ITA-10234","secret_name":"payment-db-password","owner":"security-team","actor":"admin","requested_by":"admin","environment":"prod","provider":"local","success":true,"message":"onboarded: app=PaymentService type=password freq=30d"}
